@@ -9,6 +9,7 @@ contentcolor: "#fff"
 
 ## Compagnie Barbarie in de Pers
 
+- <a href="https://www.pzazz.theater/nl/recensies/jeugdtheater/rouwen-voor-beginners">pzazz — Finale: Rouwen voor beginners (maart 2026)</a>
 - <a href="/pers/2025-02-02-premiere-pzazz.pdf">pzazz — Première (februari 2025)</a>
 - <a href="https://www.theaterkrant.nl/recensie/grote-mensen-4/compagnie-barbarie-bronks/">Theaterkrant — Grote Mensen (augustus 2024)</a>
 - <a href="https://www.demorgen.be/tv-cultuur/compagnie-barbarie-goochelt-met-humor-filosofie-en-waarheid~b76107c0/">De Morgen — Dit is niet de titel (maart 2023)</a>
