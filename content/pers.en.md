@@ -10,7 +10,7 @@ contentcolor: "#fff"
 
 ## Company Barbarie in the Media
 
-- <a href="/pers/2025-02-02-premiere-pzazz.pdf">pzazz — Première (February 2025)</a>
+- <a href="/pers/2025-02-02-premiere-pzazz.pdf">pzazz — Premiere (February 2025)</a>
 - <a href="https://www.theaterkrant.nl/recensie/grote-mensen-4/compagnie-barbarie-bronks/">Theaterkrant — Grown Ups (August 2024)</a>
   - <a href="https://www.demorgen.be/tv-cultuur/compagnie-barbarie-goochelt-met-humor-filosofie-en-waarheid~b76107c0/">De Morgen — This Is Not The Title (March 2023)</a>
 - <a href="/pers/2023-02-07-dit-is-niet-de-titel-de-standaard.jpg">De Standaard — This Is Not The Title (February 2023)</a>

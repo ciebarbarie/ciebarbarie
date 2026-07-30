@@ -35,7 +35,7 @@ Time is one of the great mysteries that has kept human beings enthralled for age
 And at the end of it, finiteness awaits us.
 
 And that is impossible to understand - neither for children nor for adults.
-Première on Swellnesday the 34th at a quarter past billion.
+Premiere on Swellnesday the 34th at a quarter past billion.
 
 **Cast**: Liesje De Backer, Amber Goethals, Lotte Vaes and Sarah Vangeel<br>
 **Director**: Karolien De Bleser<br>
