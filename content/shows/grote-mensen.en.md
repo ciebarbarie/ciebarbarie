@@ -2,7 +2,7 @@
 title: Grown-Ups (4+)
 slug: grown-ups
 active: true
-weight: 17
+weight: 170
 bit-1-start: -500
 bit-1-end: 700
 slide-count: 1

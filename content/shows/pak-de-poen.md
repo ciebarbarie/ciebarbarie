@@ -2,7 +2,7 @@
 title: Pak De Poen! (7+)
 slug: pak-de-poen
 active: false
-weight: 14
+weight: 110
 images:
   "pak-de-poen-1.jpg": Franky Verdickt
   "pak-de-poen-2.jpg": Franky Verdickt

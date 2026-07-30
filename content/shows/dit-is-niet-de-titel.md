@@ -2,7 +2,7 @@
 title: Dit Is Niet De Titel (7+)
 slug: dit-is-niet-de-titel
 active: true
-weight: 16
+weight: 150
 bit-1-start: -500
 bit-1-end: 700
 slide-count: 4

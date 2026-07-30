@@ -2,7 +2,7 @@
 title: Finale (6+)
 slug: finale
 active: true
-weight: 19
+weight: 190
 slide-count: 4
 images:
   "finale-1.jpg": Franky Verdickt

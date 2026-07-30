@@ -2,7 +2,7 @@
 title: Spionkop
 slug: spionkop
 active: false
-weight: 5
+weight: 50
 bit-1-start: 0
 bit-1-end: 500
 bit-2-start: 500

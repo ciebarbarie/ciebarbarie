@@ -2,7 +2,7 @@
 title: Cash In! (7+)
 slug: cash-in
 active: false
-weight: 14
+weight: 110
 images:
   "pak-de-poen-1.jpg": Nick Mattan
   "pak-de-poen-2.jpg": Nick Mattan

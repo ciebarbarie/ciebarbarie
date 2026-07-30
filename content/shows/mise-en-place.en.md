@@ -2,7 +2,7 @@
 title: Mise en Place (6+)
 slug: mise-en-place
 active: false
-weight: 15
+weight: 120
 slide-count: 1
 images:
   "mise-en-place-1.jpg": Franky Verdickt

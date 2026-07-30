@@ -2,7 +2,7 @@
 title: Wa Wilder Man + Filosofische Workshop
 slug: wa-wilder-man-plus
 active: false
-weight: 8
+weight: 80
 bit-1-start: 50
 bit-1-end: 1000
 images:

@@ -2,7 +2,7 @@
 title: Mudders (8+)
 slug: mudders
 active: false
-weight: 11
+weight: 100
 images:
   "modders-1.jpg": Franky Verdickt
   "modders-2.jpg": Franky Verdickt

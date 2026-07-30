@@ -2,7 +2,7 @@
 title: Modders (8+)
 slug: modders
 active: false
-weight: 11
+weight: 100
 images:
   "modders-1.jpg": Franky Verdickt
   "modders-2.jpg": Franky Verdickt

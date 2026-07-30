@@ -2,7 +2,7 @@
 title: Risk
 slug: risk
 active: false
-weight: 7
+weight: 70
 bit-1-start: 0
 bit-1-end: 400
 images:

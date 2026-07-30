@@ -2,7 +2,7 @@
 title: IDENTICITY
 slug: identicity
 active: false
-weight: 10
+weight: 90
 poster: true
 images:
   "identicity-1.jpg": FKPH-Felix Kindermann

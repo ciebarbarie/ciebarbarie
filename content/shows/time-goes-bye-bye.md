@@ -2,7 +2,7 @@
 title: Time Goes Bye Bye (7+)
 slug: time-goes-bye-bye
 active: true
-weight: 13
+weight: 140
 bit-1-start: -500
 bit-1-end: 700
 slide-count: 1

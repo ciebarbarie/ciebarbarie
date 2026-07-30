@@ -2,7 +2,7 @@
 title: Too Far East is West
 slug: too-far-east-is-west
 active: false
-weight: 2
+weight: 20
 bit-1-start: -500
 bit-1-end: 0
 bit-2-start: 0

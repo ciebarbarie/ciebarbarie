@@ -2,7 +2,7 @@
 title: Grote Mensen (4+)
 slug: grote-mensen
 active: true
-weight: 17
+weight: 170
 bit-1-start: -500
 bit-1-end: 700
 slide-count: 1

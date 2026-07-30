@@ -2,7 +2,7 @@
 title: Be Wilder Man (5+)
 slug: be-wilder-man
 active: true
-weight: 9
+weight: 160
 bit-1-start: 50
 bit-1-end: 1000
 images:
