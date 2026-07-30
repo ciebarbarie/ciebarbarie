@@ -1,5 +1,5 @@
 ---
-title: Be Wilder Man (4+)
+title: Be Wilder Man (5+)
 slug: be-wilder-man
 active: true
 weight: 9
