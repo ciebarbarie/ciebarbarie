@@ -119,6 +119,10 @@ contentcolor: "#fff"
 <tr><td>Thu 20 May</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Tervuren</td><td><a href="https://www.dewarandepoort.be/activiteiten/compagnie-barbarie-finale2026">CC De Warandepoort</a></td></tr>
 
   <tr><td colspan="5"><strong>GROWN-UPS</strong></td></tr>
+<tr><td colspan="5"><strong>2026</strong></td></tr>
+
+<tr><td>Tue 20 Oct</td><td>14.00</td><td><a href="/en/shows/grown-ups">Grown-Ups</a></td><td>Den Haag</td><td><a href="https://www.debetovering.nl/programma-overzicht/grote-mensen">De Betovering</a></td></tr>
+
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
 <tr><td>Sun 28 Feb</td><td>14.00</td><td><a href="/en/shows/grown-ups">Grown-Ups</a></td><td>Peer</td><td><a href="https://www.biccpeer.be">BICC 't Poorthuis</a></td></tr>
