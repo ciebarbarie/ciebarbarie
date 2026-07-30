@@ -1,7 +1,7 @@
 ---
 title: Wa Wilder Man (5+)
 slug: wa-wilder-man
-active: false
+active: true
 weight: 9
 bit-1-start: 50
 bit-1-end: 1000
@@ -64,4 +64,3 @@ Daarom kijken we na 10 jaar met een frisse blik naar deze waardevolle voorstelli
 **Techniek en Geluidsontwerp**: Saul Mombaerts <br>
 **Productie**: BRONKS en De Studio <br>
 **Persfoto's**: Franky Verdickt <br>
-
