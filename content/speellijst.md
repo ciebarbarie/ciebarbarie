@@ -12,7 +12,7 @@ contentcolor: "#fff"
 <table class="playlist">
 
  <tr><td colspan="5"><strong>FEESTWEEKEND! FEESTWEEKEND!</strong></td></tr>
- <tr><td>Vri 22- Zo 24 jan 2027</td>Wa Wilder Man Time goes bye bye Première Finale<td></td><td><a href="BRONKS"></a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/event/20-jaar-compagnie-barbarie?type=VRIJE%20VOORSTELLING">Bronks</a></td></tr>
+ <tr><td>Vri 22- Zo 24 jan 2027</td><td></td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a>, <a href="/nl/shows/time-goes-bye-bye">Time goes bye bye</a>, <a href="/nl/shows/premiere">Première</a>, <a href="/nl/shows/finale">Finale</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/event/20-jaar-compagnie-barbarie?type=VRIJE%20VOORSTELLING">Bronks</a></td></tr>
 
   <tr><td colspan="5"><strong>WA WILDER MAN</strong></td></tr>
 
@@ -38,7 +38,7 @@ contentcolor: "#fff"
 
 <tr><td>Vr 15 jan</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Sint-Pieters-Leeuw</td><td><a href="https://www.brulspl.be">OC De Merselborre (CC Coloma)</a></td></tr>
 
-<tr><td>Di 16 feb</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/programma/4221/wa-wilder-man">BRONKS</a></td></tr>
+<tr><td>Di 16 feb</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/professionals/wa-wilder-man">BRONKS</a></td></tr>
 
 <tr><td>Ma 1 mrt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Waregem</td><td><a href="https://scholen.ccdeschakel.be/voorstelling/665/schakelbox/wa-wilder-man">CC De Schakel – Schakelbox</a></td></tr>
 
