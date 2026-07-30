@@ -98,7 +98,7 @@ contentcolor: "#fff"
 
 <tr><td>Fri 11 Sep</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
 
-<tr><td>Sat 12 Sep</td><td>family performance</td><td><a href="/en/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
+<tr><td>Sat 12 Sep</td><td>15.00</td><td><a href="/en/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
 
 <tr><td>Tue 6 Oct</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/professionals/finale">BRONKS</a></td></tr>
 
