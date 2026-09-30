@@ -20,7 +20,6 @@ contentcolor: "#fff"
   
 <tr><td>Do 15 okt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
 <tr><td>Vrij 16 okt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Za 17 okt</td><td>11.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
 <tr><td>Za 17 okt</td><td>15.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
 <tr><td>Zo 18 okt</td><td>14.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Turnhout</td><td><a href="https://www.warande.be/programma/companie-barbarie-bronks-de-studio-8wc5">de Warande</a></td></tr>
 <tr><td>Zo 25 okt</td><td>15.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Tervuren</td><td><a href="https://www.visittervuren.be/activiteiten/detail/3755/compagnie-barbarie-bronks-de-studio-5-wa-wilder-man">CC De Warandepoort</a></td></tr>
@@ -36,7 +35,7 @@ contentcolor: "#fff"
 
 <tr><td>Ma 11 jan</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Roeselare</td><td><a href="https://www.despil.be/agenda/wa-wilder-man-zvbg">De Spil</a></td></tr>
 
-<tr><td>Vr 15 jan</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Sint-Pieters-Leeuw</td><td><a href="https://www.brulspl.be">OC De Merselborre (CC Coloma)</a></td></tr>
+<tr><td>Do 14 & Vr 15 jan</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Sint-Pieters-Leeuw</td><td><a href="https://www.brulspl.be">OC De Merselborre (CC Coloma)</a></td></tr>
 
 <tr><td>Di 16 feb</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/professionals/wa-wilder-man">BRONKS</a></td></tr>
 
