@@ -87,8 +87,6 @@ contentcolor: "#fff"
   <tr><td colspan="5"><strong>GROTE MENSEN</strong></td></tr>
 
 
-<tr><td>Di 20 okt</td><td>14.00</td><td><a href="/nl/shows/grote-mensen">Grote mensen</a></td><td>Den Haag</td><td><a href="https://www.debetovering.nl/programma-overzicht/grote-mensen">De Betovering</a></td></tr>
-
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
 <tr><td>Zo 28 feb</td><td>14.00</td><td><a href="/nl/shows/grote-mensen">Grote mensen</a></td><td>Peer</td><td><a href="https://www.biccpeer.be">BICC 't Poorthuis</a></td></tr>
