@@ -18,21 +18,6 @@ contentcolor: "#fff"
 
   <tr><td colspan="5"><strong>BE WILDER MAN</strong></td></tr>
 
-  <tr><td colspan="5"><strong>2026</strong></td></tr>
-  
-<tr><td>Thu 15 Oct</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Fri 16 Oct</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Sat 17 Oct</td><td>11.00</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Sat 17 Oct</td><td>15.00</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Sun 18 Oct</td><td>14.00</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Turnhout</td><td><a href="https://www.warande.be/programma/companie-barbarie-bronks-de-studio-8wc5">de Warande</a></td></tr>
-<tr><td>Sun 25 Oct</td><td>15.00</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Tervuren</td><td><a href="https://www.visittervuren.be/activiteiten/detail/3755/compagnie-barbarie-bronks-de-studio-5-wa-wilder-man">CC De Warandepoort</a></td></tr>
-<tr><td>Mon 26 Oct</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Maasmechelen</td><td><a href="https://www.ccmaasmechelen.be/nl/scholen">CC Maasmechelen</a></td></tr>
-<tr><td>Tue 10 Nov</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Anzegem</td><td><a href="https://www.anzegem.be/cultuur">GC De Zinnen</a></td></tr>
-<tr><td>Sat 21 Nov</td><td>17.00</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Dilbeek</td><td><a href="https://www.westrand.be/programma/wa-wilder-man-5-r46p">CC Westrand</a></td></tr>
-<tr><td>Tue 24 Nov</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Puurs-Sint-Amands</td><td><a href="https://scholenaanbod.klein-brabant.be/activiteiten/6216">Theaterzaal Kollebloem</a></td></tr>
-<tr><td>Sun 13 Dec</td><td>15.00</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Vilvoorde</td><td><a href="https://www.hetbolwerk.be">cc Het Bolwerk</a></td></tr>
-
-<tr><td>Sun 20 Dec</td><td>15.30</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Beernem</td><td><a href="https://www.beernem.be/tickets">OC De Kleine Beer</a></td></tr>
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 <tr><td>Tue 5 Jan</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Leuven</td><td><a href="https://www.30cc.be">30CC / Minnepoort</a></td></tr>
 
@@ -48,6 +33,8 @@ contentcolor: "#fff"
 
 <tr><td>Wed 3 Mar</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Waregem</td><td><a href="https://scholen.ccdeschakel.be/voorstelling/665/schakelbox/wa-wilder-man">CC De Schakel – Schakelbox</a></td></tr>
 
+<tr><td>Thu 25 Mar</td><td>16.30</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Almere (NL)</td><td><a href="https://www.2turvenhoog.nl/festival">2turvenhoog festival</a></td></tr>
+
 <tr><td>Wed 7 Apr</td><td>15.30</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Kortemark</td><td><a href="https://www.kortemark.be">CC De Beuk</a></td></tr>
 
 <tr><td>Tue 27 Apr</td><td>school performances</td><td><a href="/en/shows/be-wilder-man">Be Wilder Man</a></td><td>Ternat</td><td><a href="https://www.ccdeploter.be/zoeken?q=wa+wilder+man">CC De Ploter</a></td></tr>
@@ -61,10 +48,6 @@ contentcolor: "#fff"
   <tr><td colspan="5"><strong>PREMIERE</strong></td></tr>
 <tr><td colspan="5"><strong>2026</strong></td></tr>
   <tr><td>Sat 3 Oct</td><td>19.30</td><td><a href="/en/shows/premiere">Premiere</a></td><td>Halle</td><td><a href="https://www.vondel.be/agenda/premiere-q8qv">CC 't Vondel</a></td></tr>
-
-<tr><td>Tue 1 Dec</td><td>school performances</td><td><a href="/en/shows/premiere">Premiere</a></td><td>Aarschot</td><td><a href="https://www.hetgasthuis.be">CC Het Gasthuis</a></td></tr>
-
-<tr><td>Thu 3 Dec</td><td>school performances</td><td><a href="/en/shows/premiere">Premiere</a></td><td>Zonhoven</td><td><a href="https://www.zonhoven.be/diensten/detail/2774/cultuur">GC Tentakel</a></td></tr>
 
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
@@ -94,20 +77,6 @@ contentcolor: "#fff"
   <tr><td colspan="5"><strong>FINALE</strong></td></tr>
 <tr><td colspan="5"><strong>2026</strong></td></tr>
 
-<tr><td>Thu 10 Sep</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
-
-<tr><td>Fri 11 Sep</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
-
-<tr><td>Sat 12 Sep</td><td>15.00</td><td><a href="/en/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
-
-<tr><td>Tue 6 Oct</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/professionals/finale">BRONKS</a></td></tr>
-
-<tr><td>Sat 10 Oct</td><td>19.30</td><td><a href="/en/shows/finale">Finale</a></td><td>Asse</td><td><a href="https://www.ccasse.be/podium/compagnie-barbarie-bronks">CC / Oud Gasthuis</a></td></tr>
-
-<tr><td>Sun 15 Nov</td><td>14.00</td><td><a href="/en/shows/finale">Finale</a></td><td>Genk</td><td><a href="https://c-mine.be/evenement/playday-x-kunstendag-voor-kinderen">C-mine</a></td></tr>
-
-<tr><td>Mon 16 Nov</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Genk</td><td><a href="https://www.c-mine.be">C-mine</a></td></tr>
-
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
 <tr><td>Tue 19 Jan</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Lanaken</td><td><a href="https://www.cclanaken.be/schoolvoorstellingen%202025-2026">CC Lanaken</a></td></tr>
@@ -119,9 +88,7 @@ contentcolor: "#fff"
 <tr><td>Thu 20 May</td><td>school performances</td><td><a href="/en/shows/finale">Finale</a></td><td>Tervuren</td><td><a href="https://www.dewarandepoort.be/activiteiten/compagnie-barbarie-finale2026">CC De Warandepoort</a></td></tr>
 
   <tr><td colspan="5"><strong>GROWN-UPS</strong></td></tr>
-<tr><td colspan="5"><strong>2026</strong></td></tr>
 
-<tr><td>Tue 20 Oct</td><td>14.00</td><td><a href="/en/shows/grown-ups">Grown-Ups</a></td><td>Den Haag</td><td><a href="https://www.debetovering.nl/programma-overzicht/grote-mensen">De Betovering</a></td></tr>
 
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
