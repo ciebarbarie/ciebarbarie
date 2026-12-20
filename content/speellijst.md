@@ -16,20 +16,6 @@ contentcolor: "#fff"
 
   <tr><td colspan="5"><strong>WA WILDER MAN</strong></td></tr>
 
-  <tr><td colspan="5"><strong>2026</strong></td></tr>
-  
-<tr><td>Do 15 okt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Vrij 16 okt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Za 17 okt</td><td>15.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Antwerpen</td><td><a href="https://www.destudio.com/nl/project/wa-wilder-man">De Studio</a></td></tr>
-<tr><td>Zo 18 okt</td><td>14.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Turnhout</td><td><a href="https://www.warande.be/programma/companie-barbarie-bronks-de-studio-8wc5">de Warande</a></td></tr>
-<tr><td>Zo 25 okt</td><td>15.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Tervuren</td><td><a href="https://www.visittervuren.be/activiteiten/detail/3755/compagnie-barbarie-bronks-de-studio-5-wa-wilder-man">CC De Warandepoort</a></td></tr>
-<tr><td>Ma 26 okt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Maasmechelen</td><td><a href="https://www.ccmaasmechelen.be/nl/scholen">CC Maasmechelen</a></td></tr>
-<tr><td>Di 10 nov</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Anzegem</td><td><a href="https://www.anzegem.be/cultuur">GC De Zinnen</a></td></tr>
-<tr><td>Za 21 nov</td><td>17.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Dilbeek</td><td><a href="https://www.westrand.be/programma/wa-wilder-man-5-r46p">CC Westrand</a></td></tr>
-<tr><td>Di 24 nov</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Puurs-Sint-Amands</td><td><a href="https://scholenaanbod.klein-brabant.be/activiteiten/6216">Theaterzaal Kollebloem</a></td></tr>
-<tr><td>Zo 13 dec</td><td>15.00</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Vilvoorde</td><td><a href="https://www.hetbolwerk.be">cc Het Bolwerk</a></td></tr>
-
-<tr><td>Zo 20 dec</td><td>15.30</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Beernem</td><td><a href="https://www.beernem.be/tickets">OC De Kleine Beer</a></td></tr>
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 <tr><td>Di 5 jan</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Leuven</td><td><a href="https://www.30cc.be">30CC / Minnepoort</a></td></tr>
 
@@ -44,6 +30,8 @@ contentcolor: "#fff"
 <tr><td>Di 2 mrt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Waregem</td><td><a href="https://scholen.ccdeschakel.be/voorstelling/665/schakelbox/wa-wilder-man">CC De Schakel – Schakelbox</a></td></tr>
 
 <tr><td>Wo 3 mrt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Waregem</td><td><a href="https://scholen.ccdeschakel.be/voorstelling/665/schakelbox/wa-wilder-man">CC De Schakel – Schakelbox</a></td></tr>
+
+<tr><td>Do 25 mrt</td><td>16.30</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Almere (NL)</td><td><a href="https://www.2turvenhoog.nl/festival">2turvenhoog festival</a></td></tr>
 
 <tr><td>Wo 7 apr</td><td>15.30</td><td><a href="/nl/shows/wa-wilder-man">Wa Wilder Man</a></td><td>Kortemark</td><td><a href="https://www.kortemark.be">CC De Beuk</a></td></tr>
 
