@@ -46,8 +46,7 @@ contentcolor: "#fff"
 
 
   <tr><td colspan="5"><strong>PREMIERE</strong></td></tr>
-<tr><td colspan="5"><strong>2026</strong></td></tr>
-  <tr><td>Sat 3 Oct</td><td>19.30</td><td><a href="/en/shows/premiere">Premiere</a></td><td>Halle</td><td><a href="https://www.vondel.be/agenda/premiere-q8qv">CC 't Vondel</a></td></tr>
+
 
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
@@ -75,7 +74,7 @@ contentcolor: "#fff"
 
 
   <tr><td colspan="5"><strong>FINALE</strong></td></tr>
-<tr><td colspan="5"><strong>2026</strong></td></tr>
+
 
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
