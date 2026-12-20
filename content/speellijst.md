@@ -45,11 +45,6 @@ contentcolor: "#fff"
 
   <tr><td colspan="5"><strong>PREMIERE</strong></td></tr>
 <tr><td colspan="5"><strong>2026</strong></td></tr>
-  <tr><td>Za 3 okt</td><td>19.30</td><td><a href="/nl/shows/premiere">Première</a></td><td>Halle</td><td><a href="https://www.vondel.be/agenda/premiere-q8qv">CC 't Vondel</a></td></tr>
-
-<tr><td>Di 1 dec</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/premiere">Première</a></td><td>Aarschot</td><td><a href="https://www.hetgasthuis.be">CC Het Gasthuis</a></td></tr>
-
-<tr><td>Do 3 dec</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/premiere">Première</a></td><td>Zonhoven</td><td><a href="https://www.zonhoven.be/diensten/detail/2774/cultuur">GC Tentakel</a></td></tr>
 
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
@@ -79,19 +74,6 @@ contentcolor: "#fff"
   <tr><td colspan="5"><strong>FINALE</strong></td></tr>
 <tr><td colspan="5"><strong>2026</strong></td></tr>
 
-<tr><td>Do 10 sep</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
-
-<tr><td>Vr 11 sep</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
-
-<tr><td>Za 12 sep</td><td>15.00</td><td><a href="/nl/shows/finale">Finale</a></td><td>Frankfurt</td><td><a href="https://www.mousonturm.de/de/programm/veranstaltungen/16860/finale">Mousonturm</a></td></tr>
-
-<tr><td>Di 6 okt</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/finale">Finale</a></td><td>Brussel</td><td><a href="https://www.bronks.be/nl/professionals/finale">BRONKS</a></td></tr>
-
-<tr><td>Za 10 okt</td><td>19.30</td><td><a href="/nl/shows/finale">Finale</a></td><td>Asse</td><td><a href="https://www.ccasse.be/podium/compagnie-barbarie-bronks">CC / Oud Gasthuis</a></td></tr>
-
-<tr><td>Zo 15 nov</td><td>14.00</td><td><a href="/nl/shows/finale">Finale</a></td><td>Genk</td><td><a href="https://c-mine.be/evenement/playday-x-kunstendag-voor-kinderen">C-mine</a></td></tr>
-
-<tr><td>Ma 16 nov</td><td>schoolvoorstellingen</td><td><a href="/nl/shows/finale">Finale</a></td><td>Genk</td><td><a href="https://www.c-mine.be">C-mine</a></td></tr>
 
 <tr><td colspan="5"><strong>2027</strong></td></tr>
 
